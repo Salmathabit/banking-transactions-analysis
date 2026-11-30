@@ -1,0 +1,13 @@
+branch_id,branch_name,region,transactions,total_amount,avg_amount,failure_rate_pct,unique_customers,amount_per_customer,rank
+BR01,Cairo - Downtown,Greater Cairo,25032.0,82285264.61,3446.21,3.62,2668.0,30841.55,1
+BR02,Cairo - Nasr City,Greater Cairo,18462.0,59413432.01,3362.77,3.27,2287.0,25978.76,2
+BR06,Alexandria - Smouha,Alexandria,13700.0,46501033.2,3561.66,3.68,1806.0,25748.08,3
+BR05,Giza - 6th October,Greater Cairo,13531.0,44548974.5,3456.09,3.68,1776.0,25083.88,4
+BR03,Cairo - Maadi,Greater Cairo,14263.0,44251791.08,3240.47,3.24,1882.0,23513.17,5
+BR04,Giza - Dokki,Greater Cairo,11469.0,35972477.21,3274.09,3.3,1764.0,20392.56,6
+BR08,Tanta,Delta,10374.0,35589841.83,3590.22,3.63,1501.0,23710.75,7
+BR09,Mansoura,Delta,10147.0,34678979.37,3579.21,3.5,1465.0,23671.66,8
+BR07,Alexandria - Mansheya,Alexandria,9582.0,30795752.48,3367.5,3.54,1389.0,22171.17,9
+BR12,Hurghada,Upper Egypt/Red Sea,8377.0,28686814.52,3588.99,3.62,1184.0,24228.73,10
+BR10,Kafr El-Sheikh,Delta,7247.0,21969083.67,3177.02,3.64,1188.0,18492.49,11
+BR11,Aswan,Upper Egypt/Red Sea,5985.0,20756711.27,3633.88,3.44,946.0,21941.56,12

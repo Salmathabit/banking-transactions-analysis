@@ -1,0 +1,9 @@
+step,rows_affected
+Removed duplicate transactions,900
+"Standardized text casing/spaces (type, status)",all rows
+Dropped rows with invalid dates,0
+Dropped rows with missing amount,1800
+Filled missing channel with 'Unknown',2233
+Imputed missing branch from customer's home branch,591
+Fixed negative amounts (abs),446
+Removed extreme outliers (>3x the 99.9th percentile per type),31

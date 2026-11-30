@@ -1,0 +1,13 @@
+branch_id,branch_name,city,region,open_year
+BR01,Cairo - Downtown,Cairo,Greater Cairo,2006
+BR02,Cairo - Nasr City,Cairo,Greater Cairo,2018
+BR03,Cairo - Maadi,Cairo,Greater Cairo,2016
+BR04,Giza - Dokki,Giza,Greater Cairo,2012
+BR05,Giza - 6th October,Giza,Greater Cairo,2012
+BR06,Alexandria - Smouha,Alexandria,Alexandria,2019
+BR07,Alexandria - Mansheya,Alexandria,Alexandria,2006
+BR08,Tanta,Tanta,Delta,2016
+BR09,Mansoura,Mansoura,Delta,2008
+BR10,Kafr El-Sheikh,Kafr El-Sheikh,Delta,2006
+BR11,Aswan,Aswan,Upper Egypt/Red Sea,2013
+BR12,Hurghada,Hurghada,Upper Egypt/Red Sea,2021
