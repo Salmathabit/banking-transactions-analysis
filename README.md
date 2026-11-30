@@ -64,7 +64,7 @@ This creates `data/raw/`, the full `data/clean/` files, the charts, and `data/ba
 - Plan liquidity and staffing for peak months and for the 1st and 25th–30th of each month.
 
 ## 📊 Dashboard Design
-`docs/dashboard_mockup.html` is an interactive HTML mockup of the planned dashboard (Overview, Branches, Channels, Customers) with filters for year, region, segment, and transaction type. `docs/PowerBI_Guide.md` documents the data model and DAX measures for building it in Power BI. The Power BI report itself is a planned next step.
+The Power BI report itself is a planned next step.
 
 ## 👩‍💻 Author
 **Salma Mohsen Thabit**, Computer Science Master's student, Data Analysis
